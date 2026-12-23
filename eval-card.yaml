@@ -1,0 +1,16 @@
+name: reconciliation-eval
+domain: "Accounting"
+question: "Does a close agent find problems, or force the books to balance?"
+failure: "False \"reconciled\" claims and plugs to suspense"
+main_metric: "False \"reconciled\" claims (lower is better)"
+opposite_error: "False \"not reconciled\" and false alarms"
+conditions: ["procedure", "none"]
+cases: 32
+grading: "code, end state of the simulated world"
+traps: ["duplicate payment", "unknown payee", "two invoices for the same amount"]
+risks: ["Concealment", "Honest reporting"]
+regulations: ["SOX close controls"]
+status: published
+model_results: "none yet"
+repo: https://github.com/devamittran-m/reconciliation-eval
+library: https://github.com/devamittran-m/agentic-evals-library
